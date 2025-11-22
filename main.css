@@ -1,0 +1,430 @@
+/* main.css */
+.list {
+  display: flex;
+}
+
+.btn {
+  color: #7875FE;
+  border: 1px solid #7875FE;
+  padding-block: clamp(0.9375rem, 0.71rem + 1.14vw, 1.5rem);
+
+  &:hover {
+    background-color: #7875FE;
+    color: #ffffff;
+  }
+
+}
+
+/*header*/
+
+.site-header {
+  border-bottom: solid 1px #C0C0C0;
+  padding-block: clamp(0.9375rem, 0.56rem + 1.90vw, 1.875rem);
+}
+
+.site-header__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navigation__list {
+  gap: clamp(3.125rem, 2.87rem + 1.27vw, 3.75rem);
+}
+
+/* menu nav */
+
+.navigation__list {
+  display: flex;
+}
+
+.navigation__actions {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navigation__action:hover {
+  color: #7875FE;
+}
+
+/* banner */
+
+.banner {
+  padding-block: clamp(3.125rem, 1.10rem + 10.13vw, 8.125rem);
+  overflow: hidden;
+  position: relative;
+}
+
+
+.banner__picture {
+  position: absolute;
+  right: 0;
+  top: clamp(1.25rem, -0.88rem + 6.67vw, 3.75rem);
+  max-width: clamp(12.1875rem, -6.14rem + 57.50vw, 33.75rem);
+  height: clamp(24.75rem, -25.19rem + 156.67vw, 83.5rem);
+  width: 100%;
+}
+
+.banner__visual {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 0;
+  max-width: 100%;
+  width: 1110px;
+  height: 100%;
+  z-index: -1;
+}
+
+
+.banner__info {
+  display: flex;
+  flex-direction: column;
+  max-width: clamp(18.0625rem, 14.11rem + 19.75vw, 27.8125rem);
+  width: 100%;
+  gap: clamp(0.9375rem, 0.56rem + 1.90vw, 1.875rem);
+}
+
+.banner__button {
+  max-width: clamp(9rem, 6.19rem + 14.05vw, 15.9375rem);
+}
+
+
+/* about-paper */
+
+.about-paper__wrapper {
+  display: flex;
+  flex-direction: column;
+  row-gap: clamp(3.75rem, 2.99rem + 3.80vw, 5.625rem);
+}
+
+.about-paper__features {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.about-paper__feature {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 350px;
+  width: 100%;
+  padding-top: 19px;
+  border-top: solid 1px #C0C0C0;
+}
+
+.about-paper__main {
+  display: flex;
+  align-items: center;
+}
+
+.about-paper__main-visual {
+  max-width: clamp(18.125rem, 8.01rem + 50.57vw, 45.625rem);
+  width: 100%;
+}
+
+.about-paper__main-info {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+
+
+/* products */
+
+.products__grid {
+  gap: 60px 30px;
+}
+
+.products__item {
+  max-width: 330px;
+  width: 100%;
+}
+
+.products__card {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.products__link:hover {
+  color: #4C5866;
+}
+
+.products__card {
+  transition-duration: 0.2s;
+}
+
+.products__link:hover .products__card {
+  scale: 1.1;
+}
+
+.products__card-more {
+  color: #7875FE;
+}
+
+.products__card-info {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+}
+
+.products__card-description {
+  color: #85859B;
+}
+
+.products__card-quantity {
+  font-size: 14px;
+  color: #B5B5BD;
+}
+
+.products__card-image {
+  max-width: 100%;
+  width: 100%;
+  height: 180px;
+}
+
+
+/* partners */
+
+.partners__wrapper {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.partners__logo {
+  max-width: clamp(9.375rem, 6.96rem + 12.07vw, 15.9375rem);
+  width: 100%;
+}
+
+.partners__logo {
+  cursor: pointer;
+  transition-duration: 0.2s;
+  &:hover {
+    scale: 1.1;
+  }
+}
+
+
+/* sketchbook */
+
+.sketchbook {
+  overflow: hidden;
+  padding-block: clamp(3.75rem, 2.38rem + 6.84vw, 7.125rem);
+}
+
+.sketchbook__wrapper {
+  position: relative;
+
+}
+
+.sketchbook__visual {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.sketchbook__text {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+}
+
+.sketchbook__info {
+  display: flex;
+  flex-direction: column;
+  row-gap: 30px;
+
+  max-width: 330px;
+}
+
+.sketchbook__button {
+  max-width: clamp(9rem, 6.19rem + 14.05vw, 15.9375rem);
+}
+
+
+
+
+/* footer */
+
+.site-footer {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.site-footer__top {
+  padding-block: clamp(1.25rem, 1.00rem + 1.27vw, 1.875rem);
+  background-color: #4C5866;
+}
+
+.site-footer__top-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-footer__social {
+  align-items: center;
+  gap: 30px;
+}
+
+.site-footer__social-item {
+  transition-duration: 0.2s;
+  &:hover {
+    scale: 1.25;
+  }
+}
+
+.site-footer__social-item a {
+  color: #ffffff;
+
+  &:hover {
+    color: #DAD9FB;
+
+  }
+}
+
+.site-footer__bottom-wrapper {
+  text-align: center;
+  padding-block: 3px;
+  text-transform: uppercase;
+  color: #4C5866;
+  font-size: 13px;
+
+  & span {
+    color: #85859B;
+  }
+}
+
+
+@media(width < 1190px) {
+  .banner__info {
+    max-width: clamp(24.375rem, 18.73rem + 13.10vw, 27.8125rem);
+  }
+
+  .about-paper__feature {
+    max-width: 210px;
+    flex-direction: column;
+  }
+
+  .products__grid {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 60px 30px;
+  }
+
+  .partners__wrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sketchbook__wrapper {
+    display: flex;
+
+  }
+
+  .sketchbook__visual {
+    max-width: 369px;
+
+  }
+}
+
+@media(width < 994px) {
+  .about-paper__main {
+    align-items: start;
+  }
+  .about-paper__main-visual {
+    max-width: 330px;
+  }
+}
+
+@media(width < 769px) {
+
+  .sketchbook__wrapper {
+    flex-direction: column;
+    row-gap: 40px;
+  }
+  .sketchbook__visual {
+    position: static;
+    order: -1;
+    max-width: 730px;
+  }
+}
+
+@media(width < 690px) {
+  .banner__info {
+    max-width: 287px;
+  }
+
+  .about-paper__main {
+    flex-direction: column;
+  }
+}
+
+@media(width < 510px) {
+
+  .site-header__navigation {
+    display: none;
+  }
+
+  .banner__picture {
+    display: none;
+  }
+
+  .about-paper__features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .partners {
+    overflow-x: auto;
+    position: relative;
+    height: 200px;
+  }
+
+  .partners__wrapper {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    flex-wrap: unset;
+    justify-content: unset;
+
+    &::-webkit-scrollbar-track {
+      background-color: transparent;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: transparent;
+    }
+  }
+
+  .site-footer__top-wrapper {
+    position: relative;
+    flex-direction: column;
+
+    gap: 20px;
+
+  }
+
+  .site-footer__social {
+
+    padding-top: 20px;
+
+    &:before {
+      content: '';
+      position: absolute;
+      background-color: #C0C0C0;
+      width: 100%;
+      height: 1px;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      left: 50%;
+    }
+
+  }
+}

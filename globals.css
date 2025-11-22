@@ -1,0 +1,138 @@
+/* globals.css */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: #85859B;
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+.d-n {
+  display: none;
+}
+
+.container {
+  max-width: clamp(71.25rem, 69.98rem + 6.33vw, 74.375rem);
+  width: 100%;
+  margin: 0 auto;
+  padding-inline: clamp(0.9375rem, 0.30rem + 3.16vw, 2.5rem);
+}
+
+.main {
+  flex-grow: 1;
+}
+
+.section {
+  padding-block: clamp(3.75rem, 2.99rem + 3.80vw, 5.625rem);
+
+  &.section-other-bg {
+    background-color: #EBEBEB;
+  }
+}
+
+
+svg {
+  color: currentColor;
+
+}
+
+a,
+button,
+label,
+input,
+textarea,
+select,
+svg * {
+  transition-duration: 0.2s;
+
+  &:focus{
+    outline: none;
+  }
+
+  &:focus-visible {
+    color: #4C5866;
+    background-color: #DAD9FB
+  }
+
+  &.active {
+    color: #4946B4;
+  }
+}
+
+
+a {
+  font-size: clamp(1.125rem, 1.07rem + 0.25vw, 1.25rem);
+  color: #4C5866;
+
+  &:hover {
+    color: #7875FE;
+  }
+}
+
+button {
+  font-size: clamp(1.125rem, 1.07rem + 0.25vw, 1.25rem);
+}
+
+p {
+  line-height: 1.5;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+
+  &.p-lh17 {
+    line-height: 1.7;
+  }
+}
+
+
+
+h1,
+.h1,
+h2,
+.h2,
+h3,
+.h3,
+h4,
+.h4,
+h5,
+.h5,
+h6,
+.h6 {
+  color: #4C5866;
+  line-height: 100%;
+}
+
+
+h1,
+.h1 {
+  font-size: clamp(1.875rem, 1.12rem + 3.80vw, 3.75rem);
+}
+
+h2,
+.h2 {
+  font-size: clamp(1.5rem, 1.35rem + 0.76vw, 1.875rem);
+}
+
+h3,
+.h3 {
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  line-height: 1.5;
+  font-weight: 500;
+}
